@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WordCraft</string>
+    <string name="home_title">Documents</string>
+    <string name="recent_documents">Recent documents</string>
+    <string name="pinned_documents">Pinned</string>
+    <string name="search_documents_hint">Search documents</string>
+    <string name="open_file">Open file</string>
+    <string name="new_document">New document</string>
+    <string name="templates">Templates</string>
+    <string name="empty_documents_title">No recent documents</string>
+    <string name="empty_documents_subtitle">Create a document from a template or open a .docx, .md, or .txt file.</string>
+    <string name="sort_by_date">Sort by date</string>
+    <string name="sort_by_name">Sort by name</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+
+    <!-- Actions -->
+    <string name="action_rename">Rename</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_share">Share</string>
+    <string name="action_export_pdf">Export as PDF</string>
+    <string name="action_export_txt">Export as Plain Text</string>
+    <string name="action_export_md">Export as Markdown</string>
+    <string name="action_pin">Pin</string>
+    <string name="action_unpin">Unpin</string>
+    <string name="action_remove_recent">Remove from list</string>
+    <string name="action_save">Save</string>
+    <string name="action_save_as">Save as…</string>
+    <string name="action_print">Print</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_discard">Discard</string>
+    <string name="action_keep_editing">Keep editing</string>
+
+    <!-- Editor status & modes -->
+    <string name="status_saved">Saved</string>
+    <string name="status_saving">Saving…</string>
+    <string name="status_unsaved">Unsaved changes</string>
+    <string name="mode_read">Read mode</string>
+    <string name="mode_edit">Edit mode</string>
+    <string name="layout_print">Print layout</string>
+    <string name="layout_reflow">Mobile reflow</string>
+    <string name="tap_to_edit">Tap to edit</string>
+
+    <!-- Recovery & Unsaved changes -->
+    <string name="recover_unsaved_title">Recover unsaved changes?</string>
+    <string name="recover_unsaved_message">WordCraft closed before your last edits to "%1$s" were saved.</string>
+    <string name="action_recover">Recover</string>
+    <string name="unsaved_exit_title">Save changes before closing?</string>
+    <string name="unsaved_exit_message">You have unsaved changes in "%1$s".</string>
+    <string name="permission_revoked_message">File permission was revoked or the file moved. Use Save as… to save a copy.</string>
+
+    <!-- Toolbar & Formatting -->
+    <string name="cd_undo">Undo</string>
+    <string name="cd_redo">Redo</string>
+    <string name="cd_bold">Bold</string>
+    <string name="cd_italic">Italic</string>
+    <string name="cd_underline">Underline</string>
+    <string name="cd_strikethrough">Strikethrough</string>
+    <string name="cd_text_color">Text color</string>
+    <string name="cd_highlight_color">Highlight color</string>
+    <string name="cd_font_family">Font family</string>
+    <string name="cd_font_size">Font size</string>
+    <string name="cd_align_left">Align left</string>
+    <string name="cd_align_center">Align center</string>
+    <string name="cd_align_right">Align right</string>
+    <string name="cd_align_justify">Justify</string>
+    <string name="cd_bullet_list">Bulleted list</string>
+    <string name="cd_numbered_list">Numbered list</string>
+    <string name="cd_indent">Increase indent</string>
+    <string name="cd_outdent">Decrease indent</string>
+    <string name="cd_styles">Styles</string>
+    <string name="cd_insert">Insert</string>
+    <string name="cd_more_formatting">More formatting</string>
+    <string name="cd_outline">Document outline</string>
+    <string name="cd_find">Find and replace</string>
+    <string name="cd_stats">Document statistics</string>
+    <string name="cd_shortcuts">Keyboard shortcuts</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_more_options">More options</string>
+
+    <!-- Sheets -->
+    <string name="sheet_formatting_title">Formatting</string>
+    <string name="sheet_styles_title">Styles</string>
+    <string name="sheet_page_setup_title">Page Setup</string>
+    <string name="sheet_insert_title">Insert</string>
+    <string name="sheet_table_title">Table</string>
+    <string name="sheet_stats_title">Document Statistics</string>
+    <string name="sheet_templates_title">Choose a template</string>
+
+    <!-- Find & Replace -->
+    <string name="find_hint">Find</string>
+    <string name="replace_hint">Replace with</string>
+    <string name="match_case">Match case</string>
+    <string name="whole_word">Whole word</string>
+    <string name="replace_one">Replace</string>
+    <string name="replace_all">All</string>
+
+    <!-- Settings -->
+    <string name="setting_theme">Theme</string>
+    <string name="setting_theme_system">Follow system</string>
+    <string name="setting_theme_light">Light</string>
+    <string name="setting_theme_dark">Dark</string>
+    <string name="setting_paper_white">Keep paper white in dark mode</string>
+    <string name="setting_default_font">Default font</string>
+    <string name="setting_default_font_size">Default font size (pt)</string>
+    <string name="setting_default_page_size">Default page size</string>
+    <string name="setting_autosave_interval">Autosave interval (seconds)</string>
+    <string name="setting_default_view">Default view layout</string>
+    <string name="setting_spell_check">Spell check</string>
+    <string name="setting_units">Measurement units</string>
+    <string name="setting_keep_screen_on">Keep screen on while editing</string>
+    <string name="setting_clear_cache">Clear autosave &amp; export cache</string>
+    <string name="setting_cache_cleared">Cache cleared</string>
+    <string name="about_description">WordCraft for Android is an offline-first word processor built with Kotlin and Jetpack Compose, compatible with Microsoft Word (.docx), Markdown, and plain text.</string>
+    <string name="cd_clear_formatting">Clear formatting</string>
+    <string name="action_insert_link">Insert link</string>
+</resources>
