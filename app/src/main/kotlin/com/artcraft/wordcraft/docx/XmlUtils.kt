@@ -1,7 +1,6 @@
 package com.artcraft.wordcraft.docx
 
 import org.xmlpull.v1.XmlPullParser
-import org.xmlpull.v1.XmlPullParserFactory
 import org.xmlpull.v1.XmlSerializer
 import java.io.InputStream
 import java.io.OutputStream
@@ -19,19 +18,13 @@ object XmlUtils {
     const val NS_DCTERMS = "http://purl.org/dc/terms/"
     const val NS_XML = "http://www.w3.org/XML/1998/namespace"
 
-    private val parserFactory: XmlPullParserFactory by lazy {
-        XmlPullParserFactory.newInstance().apply {
-            isNamespaceAware = true
-        }
-    }
-
     fun newParser(input: InputStream): XmlPullParser =
-        parserFactory.newPullParser().apply {
+        DomXmlPullParser().apply {
             setInput(input, "UTF-8")
         }
 
     fun newSerializer(output: OutputStream): XmlSerializer =
-        parserFactory.newSerializer().apply {
+        PureXmlSerializer().apply {
             setOutput(output, "UTF-8")
             startDocument("UTF-8", true)
         }
