@@ -5,7 +5,6 @@ import com.artcraft.wordcraft.model.Document
 import com.artcraft.wordcraft.model.Paragraph
 import com.artcraft.wordcraft.model.SectionProps
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class PagePaginatorTest {
@@ -23,8 +22,8 @@ class PagePaginatorTest {
         assertEquals(2, pages.size)
         assertEquals(1, pages[0].pageNumber)
         assertEquals(2, pages[1].pageNumber)
-        assertTrue(pages[0].blocks.first().block is Block.ParagraphBlock)
-        assertTrue(pages[1].blocks.first().block is Block.ParagraphBlock)
+        assertEquals(listOf(0), pages[0].blockIndices)
+        assertEquals(listOf(2), pages[1].blockIndices)
     }
 
     @Test

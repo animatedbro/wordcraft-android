@@ -40,7 +40,7 @@ import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.outlined.Info
 import androidx.compose.material.icons.outlined.Keyboard
-import androidx.compose.material.icons.outlined.Toc
+import androidx.compose.material.icons.automirrored.outlined.Toc
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DrawerValue
@@ -338,7 +338,7 @@ fun EditorScreen(
                     },
                     actions = {
                         IconButton(onClick = { scope.launch { drawerState.open() } }) {
-                            Icon(Icons.Outlined.Toc, contentDescription = stringResource(R.string.cd_outline))
+                            Icon(Icons.AutoMirrored.Outlined.Toc, contentDescription = stringResource(R.string.cd_outline))
                         }
                         IconButton(onClick = { viewModel.toggleFindBar(!showFindBar) }) {
                             Icon(Icons.Default.Search, contentDescription = stringResource(R.string.cd_find))
