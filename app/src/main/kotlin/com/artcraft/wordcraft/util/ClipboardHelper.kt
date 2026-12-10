@@ -17,7 +17,7 @@ object ClipboardHelper {
                 if (r.props.italic == true) chunk = "<i>$chunk</i>"
                 if (r.props.underline != null && r.props.underline != Underline.NONE) chunk = "<u>$chunk</u>"
                 if (r.props.strike == true) chunk = "<s>$chunk</s>"
-                if (!r.hyperlinkUrl.isNullOrBlank()) chunk = "<a href="${Html.escapeHtml(r.hyperlinkUrl)}">$chunk</a>"
+                if (!r.hyperlinkUrl.isNullOrBlank()) chunk = "<a href=\"${Html.escapeHtml(r.hyperlinkUrl)}\">$chunk</a>"
                 append(chunk)
             }
         }
