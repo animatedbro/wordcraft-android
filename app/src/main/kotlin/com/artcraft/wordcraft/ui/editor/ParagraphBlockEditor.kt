@@ -1,5 +1,7 @@
 package com.artcraft.wordcraft.ui.editor
 
+import androidx.compose.material3.MaterialTheme
+
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Box
@@ -90,8 +92,9 @@ fun ParagraphBlockEditor(
     val pProps = StyleResolver.resolveParagraphProps(paragraph.props, styleSheet)
     val plainText = paragraph.plainText()
 
-    val annotated = remember(paragraph, styleSheet, paperTextColor, searchMatches, blockIndex) {
-        buildParagraphAnnotatedString(paragraph, styleSheet, paperTextColor, searchMatches, blockIndex)
+    val searchHighlightColor = WordCraftThemeTokens.colors.searchMatchBackground
+    val annotated = remember(paragraph, styleSheet, paperTextColor, searchMatches, blockIndex, searchHighlightColor) {
+        buildParagraphAnnotatedString(paragraph, styleSheet, paperTextColor, searchMatches, blockIndex, searchHighlightColor)
     }
 
     val textAlign = when (pProps.align) {
@@ -318,7 +321,8 @@ private fun buildParagraphAnnotatedString(
     styleSheet: StyleSheet,
     defaultColor: Color,
     searchMatches: List<SearchMatch>,
-    blockIndex: Int
+    blockIndex: Int,
+    searchHighlightColor: Color
 ): AnnotatedString = buildAnnotatedString {
     for (run in paragraph.runs) {
         val resolved = StyleResolver.resolveCharProps(run.props, paragraph.props.styleId, styleSheet)

@@ -122,13 +122,13 @@ class HomeViewModel(
         val doc = kind.createDocument(s.defaultFont, s.defaultFontSizePt, s.defaultPageSize)
         val title = if (kind == TemplateKind.BLANK) "Untitled Document" else kind.title
         val loaded: LoadedDocument = docRepo.createNewDocument(doc, title)
-        _effects.send(HomeUiEffect.OpenDocument(loaded.id, startInEditMode = true))
+        _effects.send(HomeUiEffect.OpenDocument(loaded.docId, startInEditMode = true))
     }
 
     fun openUri(uri: Uri) = viewModelScope.launch {
         runCatching { docRepo.openUri(uri) }
             .onSuccess { loaded ->
-                _effects.send(HomeUiEffect.OpenDocument(loaded.id, startInEditMode = false))
+                _effects.send(HomeUiEffect.OpenDocument(loaded.docId, startInEditMode = false))
             }
             .onFailure { err ->
                 _effects.send(HomeUiEffect.ShowMessage(err.message ?: "Unable to open file."))

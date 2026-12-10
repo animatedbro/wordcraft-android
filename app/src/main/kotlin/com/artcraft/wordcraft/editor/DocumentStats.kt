@@ -33,7 +33,7 @@ object DocumentStatsCalculator {
             charsWithSpaces += text.length
             charsNoSpaces += text.count { !it.isWhitespace() }
             if (text.isNotBlank()) {
-                words += text.trim().split(Regex("\s+")).count { it.isNotEmpty() }
+                words += text.trim().split(Regex("\\s+")).count { it.isNotEmpty() }
             }
         }
 

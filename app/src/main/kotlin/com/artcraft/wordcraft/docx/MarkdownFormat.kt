@@ -32,8 +32,8 @@ object MarkdownFormat {
                         )
                     )
                 }
-                line.matches(Regex("^\d+\.\s+.*")) -> {
-                    val content = line.replaceFirst(Regex("^\d+\.\s+"), "")
+                line.matches(Regex("^\\d+\\.\\s+.*")) -> {
+                    val content = line.replaceFirst(Regex("^\\d+\\.\\s+"), "")
                     blocks.add(
                         Block.ParagraphBlock(
                             paragraph = parseInline(

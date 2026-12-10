@@ -1,5 +1,7 @@
 package com.artcraft.wordcraft.ui.editor
 
+import com.artcraft.wordcraft.editor.EditorCommand
+
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
